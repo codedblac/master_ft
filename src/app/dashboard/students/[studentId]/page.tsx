@@ -28,7 +28,7 @@ export default function StudentProfilePage() {
 
   return (
     <div className="space-y-6">
-       <div className="flex items-center space-x-4">
+      <div className="flex items-center space-x-4">
             <Avatar className="h-24 w-24 border">
                 <AvatarImage src={student.photo || "https://placehold.co/100x100.png"}  data-ai-hint="person student"/>
                 <AvatarFallback>{student.first_name?.[0]}{student.last_name?.[0]}</AvatarFallback>
@@ -67,10 +67,10 @@ export default function StudentProfilePage() {
         <TabsContent value="documents">
             <StudentDocuments studentId={student.id} />
         </TabsContent>
-         <TabsContent value="health">
+        <TabsContent value="health">
             <MedicalFlags studentId={student.id} />
         </TabsContent>
-         <TabsContent value="guardians">
+        <TabsContent value="guardians">
             <GuardianRelationships studentId={student.id} />
         </TabsContent>
       </Tabs>
